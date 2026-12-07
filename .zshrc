@@ -9,3 +9,4 @@ STARSHIP_CONFIG=${HOME}/.config/starship.toml
 eval "$(starship init zsh)"
 
 alias wybrs="git branch -a | grep wyatt"
+alias gs="git status"
