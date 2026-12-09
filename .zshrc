@@ -15,3 +15,7 @@ alias gch="git checkout"
 alias gps="git push"
 alias ga="git add"
 alias gcm="git commit"
+
+function rebase_br {
+  git rebase -i "$(git merge-base HEAD origin/main)"
+}
