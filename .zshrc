@@ -6,7 +6,7 @@ source ~/dotfiles/zsh-autosuggestions.zsh
 STARSHIP_CONFIG=${HOME}/.config/starship.toml
 eval "$(starship init zsh)"
 
-alias wybrs="git branch -a | grep wyatt"
+alias wbl="git branch -a | grep wyatt"
 alias gs="git status"
 alias gd="git diff"
 alias gpl="git pull"
